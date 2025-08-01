@@ -3,7 +3,7 @@
 
 欢迎使用 VoiceTransl！这是一个功能强大的 AI 视频、音频处理工具，集成了语音识别、翻译、字幕处理、音视频剪辑与合成等多种功能。本 Wiki 将为您详细介绍软件的各项功能。
 
-## 关于
+## 关于页面
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/bca95c27-fa47-47a2-91fa-67613c4ed12c" />
 
@@ -49,7 +49,7 @@
 
 -----
 
-## 日志 (Log)
+## 日志页面 (Log)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/5b743243-b2be-4b2d-af74-49be9e6767a6" />
 
@@ -64,7 +64,7 @@
 
 -----
 
-## 听写设置 (Dictation Settings)
+## 听写设置页面 (Dictation Settings)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/f68ffb51-4f67-406c-a156-d585ab66ab84" />
 
@@ -83,7 +83,38 @@
 
 -----
 
-## 翻译设置 (Translation Settings)
+## 听写模型配置
+
+* 本项目使用[whisper.cpp](https://github.com/ggerganov/whisper.cpp)模型，引擎已经为Vulkan编译配置好，兼容N卡/A卡/I卡。模型需要自行下载，请选择合适的whisper.cpp模型下载然后放到`whisper`文件夹。
+
+| 名称 | 磁盘    | 显存     | 链接 |
+| ------ | ------- | ------- | ----- |
+| ggml-small.bin  | 466 MiB | ~852 MB | [下载](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin?download=true) |
+| ggml-medium.bin | 1.5 GiB | ~2.1 GB | [下载](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-medium.bin?download=true) |
+| ggml-large-v2.bin  | 2.9 GiB | ~3.9 GB | [下载](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v2.bin?download=true) |
+
+* NVIDIA显卡可以使用[faster-whisper](https://github.com/Purfview/whisper-standalone-win)模型，支持更高的速度和VAD功能。请根据[配置要求](whisper-faster/README.md)下载文件。模型需要自行下载，请选择合适的模型下载然后放到`whisper-faster`文件夹。
+
+| 名称  | 磁盘    | 显存     | 链接 |
+| ------ | ------- | ------- | ----- |
+| faster-whisper-small  | 463 MiB | ~1 GB | [下载](https://huggingface.co/Systran/faster-whisper-small) |
+| faster-whisper-medium | 1.42 GiB | ~2 GB | [下载](https://huggingface.co/Systran/faster-whisper-medium) |
+| faster-whisper-large-v3  | 2.87 GiB | ~3 GB | [下载](https://huggingface.co/Systran/faster-whisper-large-v3) |
+
+`faster-whisper`模型请参考下面的文件夹结构，必须要以`faster-whisper-`开头。
+
+```plaintext
+faster-whisper-xxx/
+    config.json
+    model.bin
+    preprocessor_config.json
+    tokenizer.json
+    vocabulary.json
+```
+
+-----
+
+## 翻译设置页面 (Translation Settings)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/36a740f2-118d-4696-baec-fd80409a9d1e" />
 
@@ -107,7 +138,48 @@
 
 -----
 
-## 字典设置 (Dictionary Settings)
+## 在线翻译配置
+
+本项目支持以下在线模型API接口，需要填写模型名称和Token。
+
+  * [DeepSeek系列](https://platform.deepseek.com/)
+  * [Moonshot系列](https://platform.moonshot.cn/)
+  * [GLM系列](https://open.bigmodel.cn)
+  * [Minimax系列](https://platform.minimaxi.com/)
+  * [Doubao系列](https://doubao.ai)
+  * [Qwen系列](https://help.aliyun.com/zh/model-studio/developer-reference/use-qwen-by-calling-api)
+  * [Gemini系列](https://www.gemini.ai)
+  * [Ollama引擎](https://ollama.com/blog/openai-compatibility)
+
+其他模型请使用`gpt-custom`兼容接口并配置自定义OpenAI地址（例如`https://api.openai.com`，默认会自动添加`/v1/chat/completions`）。
+
+-----
+
+## 离线翻译配置
+
+* 本地翻译模型基于[llama.cpp](https://github.com/ggerganov/llama.cpp)引擎，已经为Vulkan编译配置好，兼容N卡/A卡/I卡。
+
+* NVIDIA显卡可以使用为[CUDA编译的版本](https://github.com/ggerganov/llama.cpp/releases/latest)，支持更高的速度和显存占用，请解压到`llama`文件夹覆盖原有文件。
+
+```
+cudart-llama-bin-win-cu12.4-x64.zip
+llama-bxxxx-bin-win-cuda-cu12.4-x64.zip
+```
+
+* 模型需要自行下载，请选择合适的llama.cpp模型下载然后放到`llama`文件夹。选择模型的时候请使用对应代码，并选择模型。非日语模型，如Qwen和Gemma，请选择`llamacpp`。
+
+| 名称 | 语言 | 代码 | 磁盘    | 显存     | 链接 |
+| ------ | ------ | ------ |  ------- | ------- | ----- |
+| [Sakura-7B-v1.0-Q4](https://github.com/SakuraLLM/SakuraLLM) | 日语 | sakura-010 |  ~5 GiB | ~8 GB | [下载](https://huggingface.co/SakuraLLM/Sakura-7B-Qwen2.5-v1.0-GGUF) |
+| [Sakura-GalTransl-7B-v3](https://github.com/xd2333/GalTransl) | 日语 | galtransl | ~5 GiB | ~8 GB | [下载](https://huggingface.co/SakuraLLM/Sakura-GalTransl-7B-v3) |
+| [Sakura-14B-v1.0-Q4](https://github.com/SakuraLLM/SakuraLLM) | 日语 |  sakura-010 | ~9 GiB | ~16 GB | [下载](https://huggingface.co/SakuraLLM/Sakura-14B-Qwen2.5-v1.0-GGUF) |
+| [Qwen3-8B-Q4](https://huggingface.co/Qwen/Qwen3-8B) | 多语种 | llamacpp | ~5 GiB | ~8 GB | [下载](https://huggingface.co/ggml-org/Qwen3-8B-GGUF) |
+| [Gemma3-12B-Q4](https://ai.google.dev/gemma/docs/core) | 多语种 | llamacpp |  ~7 GiB | ~14 GB | [下载](https://huggingface.co/ggml-org/gemma-3-12b-it-GGUF) |
+
+
+-----
+
+## 字典设置页面 (Dictionary Settings)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/3f5eadbf-a367-4b4b-a764-6eb7e69c38a0" />
 
@@ -123,7 +195,7 @@
 
 -----
 
-## 分割工具 (Splitting Tools)
+## 分割工具页面 (Splitting Tools)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/b7aefb81-a8eb-49d4-b8da-6abed6a62e8a" />
 
@@ -174,7 +246,18 @@
 
 -----
 
-## 字幕总结 (Subtitle Summary)
+## 人声分离配置
+
+人声分离基于[MDX-Net](https://github.com/kuielab/mdx-net)模型，模型请在[链接](https://github.com/TRvlvr/model_repo/releases/tag/all_public_uvr_models)处下载，并放到`uvr`文件夹下。推荐使用以下模型：
+
+- `UVR-MDX-NET-Inst_Main.onnx`
+- `UVR-MDX-NET-Inst_HQ_3.onnx`
+- `UVR_MDXNET_KARA_2.onnx`
+
+
+-----
+
+## 字幕总结页面 (Subtitle Summary)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/d534d291-4226-4a90-9591-cc0ed597ce06" />
 
