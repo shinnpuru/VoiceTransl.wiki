@@ -5,6 +5,9 @@
 
 ## 关于
 
+<img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/bca95c27-fa47-47a2-91fa-67613c4ed12c" />
+
+
 **“关于”** 页面是您打开软件后看到的第一个界面，提供了项目的基本信息和快速开始的指引。
 
   * **功能简介**:
@@ -21,6 +24,9 @@
 -----
 
 ## 主页 (Home)
+
+<img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/e49e2e54-6f82-4fa3-b607-ee539c56511d" />
+
 
 **“主页”** 是软件的核心操作界面，您可以在这里输入文件、配置基本参数并启动任务。
 
@@ -43,7 +49,25 @@
 
 -----
 
+## 日志 (Log)
+
+<img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/5b743243-b2be-4b2d-af74-49be9e6767a6" />
+
+
+**“日志”** 页面会实时显示程序运行过程中的所有详细信息、警告和错误。
+
+  * **用途**: 当程序运行出现问题时，此处的日志是排查错误的 **关键信息来源**。您可以将 `log.txt` 文件中的内容复制出来，以便向开发者报告问题。
+  * **特性**:
+      * **实时更新**: 日志会随着程序的运行自动刷新。
+      * **等宽字体**: 方便阅读和对齐。
+      * **自动滚动**: 始终显示最新的日志信息。
+
+-----
+
 ## 听写设置 (Dictation Settings)
+
+<img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/f68ffb51-4f67-406c-a156-d585ab66ab84" />
+
 
 **“听写设置”** 页面用于配置语音识别（即“听写”）功能。
 
@@ -60,6 +84,9 @@
 -----
 
 ## 翻译设置 (Translation Settings)
+
+<img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/36a740f2-118d-4696-baec-fd80409a9d1e" />
+
 
 **“翻译设置”** 页面用于配置翻译功能，支持多种在线和离线翻译模型。
 
@@ -82,6 +109,9 @@
 
 ## 字典设置 (Dictionary Settings)
 
+<img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/3f5eadbf-a367-4b4b-a764-6eb7e69c38a0" />
+
+
 **“字典设置”** 页面允许您通过自定义字典和提示来提高翻译的准确性和一致性。
 
   * **自定义字典**:
@@ -94,6 +124,9 @@
 -----
 
 ## 分割工具 (Splitting Tools)
+
+<img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/b7aefb81-a8eb-49d4-b8da-6abed6a62e8a" />
+
 
 **“分割工具”** 提供了一系列实用工具，用于处理长视频和字幕文件。
 
@@ -116,6 +149,9 @@
 -----
 
 ## 合成工具 (Synthesis Tools)
+
+<img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/6eb89fe2-224c-498d-b507-84ede86efaae" />
+
 
 **“合成工具”** 提供了人声分离和视频合成的功能。
 
@@ -140,6 +176,9 @@
 
 ## 字幕总结 (Subtitle Summary)
 
+<img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/d534d291-4226-4a90-9591-cc0ed597ce06" />
+
+
 **“字幕总结”** 功能利用大语言模型（LLM）为生成的字幕文件创建带时间戳的内容摘要。
 
   * **API 配置**:
@@ -151,14 +190,4 @@
       * **输入文件**: 将一个或多个 **SRT 字幕文件** 拖拽到文本框中。
       * **运行**: 点击 **“🚀 运行”**，程序会为每个字幕文件生成一个 `.summary.txt` 格式的摘要文件。
 
------
 
-## 日志 (Log)
-
-**“日志”** 页面会实时显示程序运行过程中的所有详细信息、警告和错误。
-
-  * **用途**: 当程序运行出现问题时，此处的日志是排查错误的 **关键信息来源**。您可以将 `log.txt` 文件中的内容复制出来，以便向开发者报告问题。
-  * **特性**:
-      * **实时更新**: 日志会随着程序的运行自动刷新。
-      * **等宽字体**: 方便阅读和对齐。
-      * **自动滚动**: 始终显示最新的日志信息。
