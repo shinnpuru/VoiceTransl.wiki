@@ -273,4 +273,36 @@ llama-bxxxx-bin-win-cuda-cu12.4-x64.zip
       * **输入文件**: 将一个或多个 **SRT 字幕文件** 拖拽到文本框中。
       * **运行**: 点击 **“🚀 运行”**，程序会为每个字幕文件生成一个 `.summary.txt` 格式的摘要文件。
 
+## 10. 常见问题
 
+1. 翻译时提示网络连接错误
+
+* 在线模型请检查网络连接是否正常，或者尝试更换代理。
+* 离线模型出现连接错误，先检查是否超显存，把离线参数从0开始逐步增加10；然后确认关闭所有的代理软件，在系统设置-网络和Internet-代理里面应该是空的。
+
+2. 更新包覆盖或多次使用之后闪退
+
+* 请尝试删除`config.txt`再启动，或重新解压程序到一个新的目录再把相应的模型迁移。
+* 缓存文件中可能存在问题，可以尝试清理下载缓存，或者重新解压程序到一个新的目录。
+
+4. 命令行输出乱码
+
+请检查系统编码是否为UTF-8，Windows控制面板-区域-更改日期、时间或数字格式-管理-更改系统区域设置-使用UTF-8提供全球语言支持。
+
+5. 不是Windows系统可以用吗
+
+Linux可以使用服务器部署进行运行，详细请参考[server分支](https://github.com/shinnpuru/GalTransl-for-ASMR/tree/server)或者使用在线镜像。MacOS暂时不支持。
+
+
+## 11. 开发步骤
+
+1. 安装依赖
+```
+pip install -r requirements.txt
+```
+
+2. 构建程序
+```
+pyinstaller separate.py --onefile --distpath uvr
+pyinstaller app.spec
+```
