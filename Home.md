@@ -3,7 +3,7 @@
 
 欢迎使用 VoiceTransl！这是一个功能强大的 AI 视频、音频处理工具，集成了语音识别、翻译、字幕处理、音视频剪辑与合成等多种功能。本 Wiki 将为您详细介绍软件的各项功能。
 
-## 关于页面
+## 1. 关于页面（About）
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/bca95c27-fa47-47a2-91fa-67613c4ed12c" />
 
@@ -23,7 +23,7 @@
 
 -----
 
-## 主页 (Home)
+## 2. 主页 (Home)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/e49e2e54-6f82-4fa3-b607-ee539c56511d" />
 
@@ -49,7 +49,7 @@
 
 -----
 
-## 日志页面 (Log)
+## 3. 日志页面 (Log)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/5b743243-b2be-4b2d-af74-49be9e6767a6" />
 
@@ -64,7 +64,7 @@
 
 -----
 
-## 听写设置页面 (Dictation Settings)
+## 4. 听写设置页面 (Dictation Settings)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/f68ffb51-4f67-406c-a156-d585ab66ab84" />
 
@@ -83,7 +83,7 @@
 
 -----
 
-## 听写模型配置
+## 4.1 听写模型配置
 
 * 本项目使用[whisper.cpp](https://github.com/ggerganov/whisper.cpp)模型，引擎已经为Vulkan编译配置好，兼容N卡/A卡/I卡。模型需要自行下载，请选择合适的whisper.cpp模型下载然后放到`whisper`文件夹。
 
@@ -114,7 +114,7 @@ faster-whisper-xxx/
 
 -----
 
-## 翻译设置页面 (Translation Settings)
+## 5. 翻译设置页面 (Translation Settings)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/36a740f2-118d-4696-baec-fd80409a9d1e" />
 
@@ -138,7 +138,7 @@ faster-whisper-xxx/
 
 -----
 
-## 在线翻译配置
+## 5.1 在线翻译配置
 
 本项目支持以下在线模型API接口，需要填写模型名称和Token。
 
@@ -155,7 +155,7 @@ faster-whisper-xxx/
 
 -----
 
-## 离线翻译配置
+## 5.2 离线翻译配置
 
 * 本地翻译模型基于[llama.cpp](https://github.com/ggerganov/llama.cpp)引擎，已经为Vulkan编译配置好，兼容N卡/A卡/I卡。
 
@@ -179,7 +179,7 @@ llama-bxxxx-bin-win-cuda-cu12.4-x64.zip
 
 -----
 
-## 字典设置页面 (Dictionary Settings)
+## 6. 字典设置页面 (Dictionary Settings)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/3f5eadbf-a367-4b4b-a764-6eb7e69c38a0" />
 
@@ -195,7 +195,7 @@ llama-bxxxx-bin-win-cuda-cu12.4-x64.zip
 
 -----
 
-## 分割工具页面 (Splitting Tools)
+## 7. 分割工具页面 (Splitting Tools)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/b7aefb81-a8eb-49d4-b8da-6abed6a62e8a" />
 
@@ -220,7 +220,7 @@ llama-bxxxx-bin-win-cuda-cu12.4-x64.zip
 
 -----
 
-## 合成工具 (Synthesis Tools)
+## 8. 合成工具 (Synthesis Tools)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/6eb89fe2-224c-498d-b507-84ede86efaae" />
 
@@ -246,7 +246,7 @@ llama-bxxxx-bin-win-cuda-cu12.4-x64.zip
 
 -----
 
-## 人声分离配置
+## 8.1 人声分离配置
 
 人声分离基于[MDX-Net](https://github.com/kuielab/mdx-net)模型，模型请在[链接](https://github.com/TRvlvr/model_repo/releases/tag/all_public_uvr_models)处下载，并放到`uvr`文件夹下。推荐使用以下模型：
 
@@ -257,7 +257,7 @@ llama-bxxxx-bin-win-cuda-cu12.4-x64.zip
 
 -----
 
-## 字幕总结页面 (Subtitle Summary)
+## 9. 字幕总结页面 (Subtitle Summary)
 
 <img width="800" height="654" alt="image" src="https://github.com/user-attachments/assets/d534d291-4226-4a90-9591-cc0ed597ce06" />
 
