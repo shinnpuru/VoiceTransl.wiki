@@ -289,9 +289,9 @@ llama-bxxxx-bin-win-cuda-cu12.4-x64.zip
 
 请检查系统编码是否为UTF-8，Windows控制面板-区域-更改日期、时间或数字格式-管理-更改系统区域设置-使用UTF-8提供全球语言支持。
 
-5. 不是Windows系统可以用吗
+5. 不是Windows/MacOS系统可以用吗
 
-Linux可以使用服务器部署进行运行，详细请参考[server分支](https://github.com/shinnpuru/GalTransl-for-ASMR/tree/server)或者使用在线镜像。MacOS暂时不支持。
+Linux可以使用服务器部署进行运行，详细请参考[server分支](https://github.com/shinnpuru/GalTransl-for-ASMR/tree/server)或者使用在线镜像。
 
 
 ## 11. 开发步骤
