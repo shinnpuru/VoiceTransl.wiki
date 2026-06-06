@@ -303,7 +303,7 @@ pip install -r requirements.txt
 
 2. 构建程序
 ```
-pyinstaller separate.spec
-pyinstaller translate.spec
+pyinstaller separate.spec --distpath .\uvr
+pyinstaller translate.spec --distpath .\translate
 pyinstaller app.spec
 ```
